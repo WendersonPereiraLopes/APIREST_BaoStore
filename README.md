@@ -135,7 +135,7 @@ Devido à estratégia de relacionamento `@ManyToOne` adotada na entidade `Pedido
 
 ## 📄 Licença
 
-Este projeto está licenciado sob a **Licença MIT**. Isso significa que você pode usar, copiar, modificar, mesclar, publicar, distribuir, sublicenciar e/ou vender cópias do software, desde que mantenha o aviso de direitos autorais. Consulte o arquivo [LICENSE]() para obter mais detalhes.
+Este projeto está licenciado sob a **Licença MIT**. Isso significa que você pode usar, copiar, modificar, mesclar, publicar, distribuir, sublicenciar e/ou vender cópias do software, desde que mantenha o aviso de direitos autorais. Consulte o arquivo [LICENSE](LICENSE) para obter mais detalhes.
 
 ---
 
